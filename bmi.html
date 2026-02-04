@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BMI Calculator</title>
+<style>
+body{display:flex;justify-content:center;align-items:center;height:100vh;font-family:Arial}
+.box{text-align:center}
+input,button{padding:10px;margin:8px}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>⚖ BMI Calculator</h2>
+<input id="w" placeholder="Weight (kg)">
+<input id="h" placeholder="Height (m)">
+<button onclick="calc()">Calculate</button>
+<h3 id="ans"></h3>
+<a href="index.html">⬅ Back</a>
+</div>
+
+<script>
+function calc(){
+let bmi=w.value/(h.value*h.value);
+ans.innerText=`BMI: ${bmi.toFixed(2)}`;
+}
+</script>
+
+</body>
+</html>

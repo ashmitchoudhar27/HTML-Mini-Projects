@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Banking System</title>
+<style>
+body{background:#667eea;font-family:Arial;display:flex;justify-content:center;align-items:center;height:100vh}
+.card{background:#fff;padding:30px;border-radius:12px;text-align:center;width:300px}
+input,button{padding:10px;margin:8px;width:100%}
+button{background:#667eea;color:#fff;border:none;border-radius:6px;cursor:pointer}
+button:hover{background:#5a67d8}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h2>🏦 Banking System</h2>
+<h3>Balance: ₹<span id="bal">1000</span></h3>
+<input id="amt" type="number" placeholder="Enter amount">
+<button onclick="deposit()">Deposit</button>
+<button onclick="withdraw()">Withdraw</button>
+<a href="index.html">⬅ Back</a>
+</div>
+
+<script>
+let balance=1000;
+function deposit(){balance+=+amt.value;bal.innerText=balance;}
+function withdraw(){if(amt.value<=balance)balance-=amt.value;bal.innerText=balance;}
+</script>
+
+</body>
+</html>

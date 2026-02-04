@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashmit Choudhary | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #0d1117;
+      color: #c9d1d9;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      border-bottom: 1px solid #30363d;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #ffffff;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #8b949e;
+      font-size: 1.1rem;
+    }
+
+    /* Sections */
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section h2 {
+      color: #ffffff;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #30363d;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* About */
+    .about p {
+      margin-top: 10px;
+      font-size: 1rem;
+    }
+
+    /* Skills */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .skills span {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 20px;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #c9d1d9;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 10px;
+      background-color: #238636;
+      color: #ffffff;
+      padding: 4px 8px;
+      font-size: 0.8rem;
+      border-radius: 5px;
+    }
+
+    /* Socials */
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .socials a {
+      border: 1px solid #30363d;
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+
+    .socials a:hover {
+      background-color: #161b22;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #30363d;
+      color: #8b949e;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Ashmit Choudhary</h1>
+    <p>I Play With Computers 👨‍💻</p>
+  </header>
+
+  <!-- About -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      Hi 👋 I'm Ashmit, a B.Tech CSE student passionate about building things with code.
+      I enjoy frontend development, problem-solving, and creating meaningful projects
+      that focus on usability and simplicity.
+    </p>
+  </section>
+
+  <!-- Tech Stack -->
+  <section>
+    <h2>Tech Stack</h2>
+    <div class="skills">
+      <span>C</span>
+      <span>C++</span>
+      <span>Java</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Tailwind CSS</span>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <div class="card">
+        <h3>Mental Health Tracker</h3>
+        <p>
+          A mental health tracker and therapy booking platform built with empathy and
+          clean UI principles.
+        </p>
+        <span class="tag">HTML</span>
+      </div>
+
+      <div class="card">
+        <h3>Gamified Habit Tracker</h3>
+        <p>
+          A habit-building platform using rewards and milestones to help users stay consistent.
+        </p>
+        <span class="tag">JavaScript</span>
+      </div>
+
+      <div class="card">
+        <h3>Poem Generator</h3>
+        <p>
+          A simple web app that generates poems dynamically for creative expression.
+        </p>
+        <span class="tag">HTML</span>
+      </div>
+
+      <div class="card">
+        <h3>Meal Planner & Grocery List</h3>
+        <p>
+          An all-in-one tool to plan meals and auto-generate grocery lists efficiently.
+        </p>
+        <span class="tag">CSS</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Socials -->
+  <section>
+    <h2>Connect With Me</h2>
+    <div class="socials">
+      <a href="https://github.com/ashmitchoudhar27">GitHub</a>
+      <a href="https://www.linkedin.com/in/ashmitchoudhary/">LinkedIn</a>
+      <a href="https://www.instagram.com/ashmit_choudharyy">Instagram</a>
+      <a href="mailto:ashmitchoudhary27@gmail.com">Email</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Ashmit Choudhary</p>
+  </footer>
+
+</body>
+</html>

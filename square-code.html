@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calculation</h1>
+    <label>Enter a Number: </label>
+    <input type ="number" id="numberInput" placeholder="Enter a number" oninput="calculate()">
+    <br>
+    <br>
+    <label>Square: </label>
+    <input type = number id="squared" >
+    <br>
+    <br>
+    <label>Cube: </label>
+    <input type = number id="cube" >
+    <br>
+    <br>
+    <label>Power to 4: </label>
+    <input type = number id="power4" >
+
+    <script>
+        function calculate(){
+            let num = document.getElementById("numberInput").value;
+            num = parseFloat(num);
+
+            let squared = num * num;
+            let cube = num * num * num;
+            let power4 = num * num * num * num;
+
+            document.getElementById("squared").value = squared;
+            document.getElementById("cube").value = cube;
+            document.getElementById("power4").value = power4;
+        }
+    </script>
+
+
+</body>
+</html>

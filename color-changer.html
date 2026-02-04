@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="bigbox justify-center gap-5 pl-150">
+    <div id="fd" class=" p-10 border-3 mt-5 border-black-500 w-15 ">
+    </div>
+
+     <div id="sd" class=" p-10 border-3 mt-5 border-black-500 w-15 ">
+    </div>
+
+     <div id="td" class=" p-10 border-3 mt-5 border-black-500 w-15">
+    </div>
+
+     <div id="fdd" class=" p-10 border-3 mt-5 border-black-500 w-15">
+    </div>
+    </div>
+    <script>
+        let fd = document.getElementById("fd");
+        let sd = document.getElementById("sd");
+        let td = document.getElementById("td");
+        let fdd = document.getElementById("fdd");
+        fd.addEventListener('click',() => {
+            fd.classList.toggle("translate-x-25");
+            sd.classList.toggle("-translate-y-26.5");
+            td.classList.toggle("translate-x-25");
+            fdd.classList.toggle("-translate-y-26.5");
+            fd.style.backgroundColor = "red";
+            sd.style.backgroundColor = "blue";
+            td.style.backgroundColor = "grey";
+            fdd.style.backgroundColor = "purple";
+
+        });
+
+         sd.addEventListener('click',() => {
+             fd.classList.toggle("translate-x-25");
+            sd.classList.toggle("-translate-y-26.5");
+            td.classList.toggle("translate-x-25");
+            fdd.classList.toggle("-translate-y-26.5");
+            fd.style.backgroundColor = "red";
+            sd.style.backgroundColor = "blue";
+            td.style.backgroundColor = "grey";
+            fdd.style.backgroundColor = "purple";
+
+        })
+
+         td.addEventListener('click',() => {
+             fd.classList.toggle("translate-x-25");
+            sd.classList.toggle("-translate-y-26.5");
+            td.classList.toggle("translate-x-25");
+            fdd.classList.toggle("-translate-y-26.5");
+            fd.style.backgroundColor = "red";
+            sd.style.backgroundColor = "blue";
+            td.style.backgroundColor = "grey";
+            fdd.style.backgroundColor = "purple";
+
+        })
+
+         fdd.addEventListener('click',() => {
+             fd.classList.toggle("translate-x-25");
+            sd.classList.toggle("-translate-y-26.5");
+            td.classList.toggle("translate-x-25");
+            fdd.classList.toggle("-translate-y-26.5");
+            fd.style.backgroundColor = "red";
+            sd.style.backgroundColor = "blue";
+            td.style.backgroundColor = "grey";
+            fdd.style.backgroundColor = "purple";
+
+        })
+    </script>
+</body>
+</html>
